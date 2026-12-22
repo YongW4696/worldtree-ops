@@ -1,14 +1,31 @@
 {
   "v": 1,
   "updated": "2026-12-22T00:00+09:00",
+  "latest": {
+    "vc": 27,
+    "name": "1.0.22"
+  },
   "notice": null,
   "mail": [
     {
       "id": "op_202612_open",
       "type": "reward",
-      "title": {"ko": "세계수 지키기 테스트에 오신 걸 환영해요", "en": "Welcome to the World Tree Guardians test", "ja": "世界樹ガーディアンズのテストへようこそ", "zh": "欢迎参加世界树守护者测试"},
-      "body": {"ko": "테스트에 참여해 주셔서 고마워요. 작은 선물을 보내요.", "en": "Thanks for joining the test. Here is a small gift.", "ja": "テストにご参加いただきありがとうございます。ささやかな贈り物です。", "zh": "感谢参与测试，送上一份小礼物。"},
-      "items": {"hero": 10, "black": 100},
+      "title": {
+        "ko": "세계수 지키기 테스트에 오신 걸 환영해요",
+        "en": "Welcome to the World Tree Guardians test",
+        "ja": "世界樹ガーディアンズのテストへようこそ",
+        "zh": "欢迎参加世界树守护者测试"
+      },
+      "body": {
+        "ko": "테스트에 참여해 주셔서 고마워요. 작은 선물을 보내요.",
+        "en": "Thanks for joining the test. Here is a small gift.",
+        "ja": "テストにご参加いただきありがとうございます。ささやかな贈り物です。",
+        "zh": "感谢参与测试，送上一份小礼物。"
+      },
+      "items": {
+        "hero": 10,
+        "black": 100
+      },
       "from": "운영팀",
       "start": "2026-12-01T00:00+09:00",
       "end": "2027-01-31T23:59+09:00"
