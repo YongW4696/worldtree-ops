@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-12-26T21:42+09:00",
+  "updated": "2026-12-27T00:36+09:00",
   "latest": {
     "vc": 32,
     "name": "1.0.23"
@@ -52,6 +52,54 @@
       "from": "운영팀",
       "start": "2026-12-22T00:00+09:00",
       "end": "2026-12-29T23:59+09:00"
+    },
+    {
+      "id": "op_20261227_ssssel1_yquyt",
+      "type": "reward",
+      "to": "wt-yquyt659s5gbj",
+      "title": {
+        "ko": "SSS 선택권 테스트 선물 (1/2)",
+        "en": "SSS select ticket test gift (1/2)",
+        "ja": "SSS選択券テストギフト (1/2)",
+        "zh": "SSS选择券测试礼物 (1/2)"
+      },
+      "body": {
+        "ko": "테스트용으로 SSS 영웅 선택권 5장 · SSS 룬 선택권 5장을 보내요.",
+        "en": "For testing: SSS hero select ×5, SSS rune select ×5.",
+        "ja": "テスト用：SSS英雄選択券 ×5・SSSルーン選択券 ×5。",
+        "zh": "测试用：SSS英雄选择券 ×5、SSS符文选择券 ×5。"
+      },
+      "items": {
+        "sel_hero_SSS": 5,
+        "sel_rune_SSS": 5
+      },
+      "from": "운영팀",
+      "start": "2026-12-27T00:00+09:00",
+      "end": "2027-01-03T23:59+09:00"
+    },
+    {
+      "id": "op_20261227_ssssel2_yquyt",
+      "type": "reward",
+      "to": "wt-yquyt659s5gbj",
+      "title": {
+        "ko": "SSS 선택권 테스트 선물 (2/2)",
+        "en": "SSS select ticket test gift (2/2)",
+        "ja": "SSS選択券テストギフト (2/2)",
+        "zh": "SSS选择券测试礼物 (2/2)"
+      },
+      "body": {
+        "ko": "테스트용으로 SSS 영웅 선택권 3장 · SSS 룬 선택권 3장을 보내요.",
+        "en": "For testing: SSS hero select ×3, SSS rune select ×3.",
+        "ja": "テスト用：SSS英雄選択券 ×3・SSSルーン選択券 ×3。",
+        "zh": "测试用：SSS英雄选择券 ×3、SSS符文选择券 ×3。"
+      },
+      "items": {
+        "sel_hero_SSS": 3,
+        "sel_rune_SSS": 3
+      },
+      "from": "운영팀",
+      "start": "2026-12-27T00:00+09:00",
+      "end": "2027-01-03T23:59+09:00"
     }
   ],
   "reset": [
